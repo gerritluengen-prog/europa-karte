@@ -1,0 +1,72 @@
+{
+  "Germany": {
+    "titel": "Deutschland",
+    "kurzbeschreibung": "Beispieltext: Hier kannst du deine Informationen zum Netzanschluss, zu Gesetzen, Behörden und Quellen eintragen.",
+    "gesetzgebung": [
+      "§ 17 EnWG – Netzanschluss",
+      "§ 18 EnWG – Allgemeine Anschlusspflicht"
+    ],
+    "behoerden": [
+      "Bundesnetzagentur",
+      "BMWK"
+    ],
+    "verfahren": "Beschreibe hier das Anschlussverfahren in Deutschland, z. B. Antragstellung, technische Prüfung, Netzverträglichkeitsprüfung und Fristen.",
+    "quellen": [
+      {
+        "name": "Gesetze im Internet – EnWG",
+        "url": "https://www.gesetze-im-internet.de/enwg_2005/"
+      },
+      {
+        "name": "Bundesnetzagentur",
+        "url": "https://www.bundesnetzagentur.de/"
+      }
+    ]
+  },
+  "Portugal": {
+    "titel": "Portugal",
+    "kurzbeschreibung": "Beispieltext: Hier kannst du deine Informationen zum Netzanschluss in Portugal eintragen.",
+    "gesetzgebung": [
+      "Regulierung durch ERSE",
+      "Vorgaben der DGEG"
+    ],
+    "behoerden": [
+      "ERSE",
+      "DGEG"
+    ],
+    "verfahren": "Beschreibe hier das Anschlussverfahren in Portugal, z. B. Antrag, technische Anforderungen, Netzbetreiber und Fristen.",
+    "quellen": [
+      {
+        "name": "ERSE",
+        "url": "https://www.erse.pt/"
+      },
+      {
+        "name": "DGEG",
+        "url": "https://www.dgeg.gov.pt/"
+      }
+    ]
+  },
+  "France": {
+    "titel": "Frankreich",
+    "kurzbeschreibung": "Platzhaltertext für Frankreich.",
+    "gesetzgebung": [],
+    "behoerden": [],
+    "verfahren": "Hier eigenen Text ergänzen.",
+    "quellen": []
+  },
+  "Spain": {
+    "titel": "Spanien",
+    "kurzbeschreibung": "Platzhaltertext für Spanien.",
+    "gesetzgebung": [],
+    "behoerden": [],
+    "verfahren": "Hier eigenen Text ergänzen.",
+    "quellen": []
+  },
+  "Italy": {
+    "titel": "Italien",
+    "kurzbeschreibung": "Platzhaltertext für Italien.",
+    "gesetzgebung": [],
+    "behoerden": [],
+    "verfahren": "Hier eigenen Text ergänzen.",
+    "quellen": []
+  }
+}
